@@ -1,0 +1,436 @@
+{
+  "user_stickers": {
+    "31": {
+      "sticker_id": 31,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "32": {
+      "sticker_id": 32,
+      "status": "have",
+      "quantity": 1
+    },
+    "33": {
+      "sticker_id": 33,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "34": {
+      "sticker_id": 34,
+      "status": "have",
+      "quantity": 1
+    },
+    "35": {
+      "sticker_id": 35,
+      "status": "have",
+      "quantity": 1
+    },
+    "36": {
+      "sticker_id": 36,
+      "status": "need",
+      "quantity": 1
+    },
+    "37": {
+      "sticker_id": 37,
+      "status": "have",
+      "quantity": 1
+    },
+    "38": {
+      "sticker_id": 38,
+      "status": "have",
+      "quantity": 1
+    },
+    "39": {
+      "sticker_id": 39,
+      "status": "have",
+      "quantity": 1
+    },
+    "40": {
+      "sticker_id": 40,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "41": {
+      "sticker_id": 41,
+      "status": "have",
+      "quantity": 1
+    },
+    "42": {
+      "sticker_id": 42,
+      "status": "need",
+      "quantity": 1
+    },
+    "43": {
+      "sticker_id": 43,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "44": {
+      "sticker_id": 44,
+      "status": "have",
+      "quantity": 1
+    },
+    "45": {
+      "sticker_id": 45,
+      "status": "need",
+      "quantity": 1
+    },
+    "46": {
+      "sticker_id": 46,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "47": {
+      "sticker_id": 47,
+      "status": "have",
+      "quantity": 1
+    },
+    "48": {
+      "sticker_id": 48,
+      "status": "need",
+      "quantity": 1
+    },
+    "49": {
+      "sticker_id": 49,
+      "status": "have",
+      "quantity": 1
+    },
+    "50": {
+      "sticker_id": 50,
+      "status": "need",
+      "quantity": 1
+    },
+    "51": {
+      "sticker_id": 51,
+      "status": "need",
+      "quantity": 1
+    },
+    "52": {
+      "sticker_id": 52,
+      "status": "have",
+      "quantity": 1
+    },
+    "59": {
+      "sticker_id": 59,
+      "status": "have",
+      "quantity": 1
+    },
+    "63": {
+      "sticker_id": 63,
+      "status": "need",
+      "quantity": 1
+    },
+    "64": {
+      "sticker_id": 64,
+      "status": "have",
+      "quantity": 1
+    },
+    "65": {
+      "sticker_id": 65,
+      "status": "have",
+      "quantity": 1
+    },
+    "66": {
+      "sticker_id": 66,
+      "status": "have",
+      "quantity": 1
+    },
+    "68": {
+      "sticker_id": 68,
+      "status": "need",
+      "quantity": 1
+    },
+    "69": {
+      "sticker_id": 69,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "70": {
+      "sticker_id": 70,
+      "status": "need",
+      "quantity": 1
+    },
+    "71": {
+      "sticker_id": 71,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "72": {
+      "sticker_id": 72,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "74": {
+      "sticker_id": 74,
+      "status": "have",
+      "quantity": 1
+    },
+    "75": {
+      "sticker_id": 75,
+      "status": "have",
+      "quantity": 1
+    },
+    "78": {
+      "sticker_id": 78,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "79": {
+      "sticker_id": 79,
+      "status": "need",
+      "quantity": 1
+    },
+    "95": {
+      "sticker_id": 95,
+      "status": "need",
+      "quantity": 1
+    },
+    "97": {
+      "sticker_id": 97,
+      "status": "have",
+      "quantity": 1
+    },
+    "98": {
+      "sticker_id": 98,
+      "status": "need",
+      "quantity": 1
+    },
+    "99": {
+      "sticker_id": 99,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "107": {
+      "sticker_id": 107,
+      "status": "need",
+      "quantity": 1
+    },
+    "127": {
+      "sticker_id": 127,
+      "status": "have",
+      "quantity": 1
+    },
+    "128": {
+      "sticker_id": 128,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "129": {
+      "sticker_id": 129,
+      "status": "have",
+      "quantity": 1
+    },
+    "130": {
+      "sticker_id": 130,
+      "status": "have",
+      "quantity": 1
+    },
+    "131": {
+      "sticker_id": 131,
+      "status": "have",
+      "quantity": 1
+    },
+    "132": {
+      "sticker_id": 132,
+      "status": "need",
+      "quantity": 1
+    },
+    "133": {
+      "sticker_id": 133,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "134": {
+      "sticker_id": 134,
+      "status": "need",
+      "quantity": 1
+    },
+    "135": {
+      "sticker_id": 135,
+      "status": "have",
+      "quantity": 1
+    },
+    "136": {
+      "sticker_id": 136,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "137": {
+      "sticker_id": 137,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "138": {
+      "sticker_id": 138,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "139": {
+      "sticker_id": 139,
+      "status": "need",
+      "quantity": 1
+    },
+    "143": {
+      "sticker_id": 143,
+      "status": "have",
+      "quantity": 1
+    },
+    "144": {
+      "sticker_id": 144,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "146": {
+      "sticker_id": 146,
+      "status": "have",
+      "quantity": 1
+    },
+    "193": {
+      "sticker_id": 193,
+      "status": "have",
+      "quantity": 1
+    },
+    "197": {
+      "sticker_id": 197,
+      "status": "have",
+      "quantity": 1
+    },
+    "199": {
+      "sticker_id": 199,
+      "status": "have",
+      "quantity": 1
+    },
+    "208": {
+      "sticker_id": 208,
+      "status": "have",
+      "quantity": 1
+    },
+    "211": {
+      "sticker_id": 211,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "212": {
+      "sticker_id": 212,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "217": {
+      "sticker_id": 217,
+      "status": "have",
+      "quantity": 1
+    },
+    "218": {
+      "sticker_id": 218,
+      "status": "have",
+      "quantity": 1
+    },
+    "219": {
+      "sticker_id": 219,
+      "status": "have",
+      "quantity": 1
+    },
+    "220": {
+      "sticker_id": 220,
+      "status": "need",
+      "quantity": 1
+    },
+    "223": {
+      "sticker_id": 223,
+      "status": "have",
+      "quantity": 1
+    },
+    "224": {
+      "sticker_id": 224,
+      "status": "have",
+      "quantity": 1
+    },
+    "229": {
+      "sticker_id": 229,
+      "status": "have",
+      "quantity": 1
+    },
+    "244": {
+      "sticker_id": 244,
+      "status": "have",
+      "quantity": 1
+    },
+    "249": {
+      "sticker_id": 249,
+      "status": "have",
+      "quantity": 1
+    },
+    "280": {
+      "sticker_id": 280,
+      "status": "have",
+      "quantity": 1
+    },
+    "285": {
+      "sticker_id": 285,
+      "status": "have",
+      "quantity": 1
+    },
+    "288": {
+      "sticker_id": 288,
+      "status": "have",
+      "quantity": 1
+    },
+    "289": {
+      "sticker_id": 289,
+      "status": "have",
+      "quantity": 1
+    },
+    "290": {
+      "sticker_id": 290,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "295": {
+      "sticker_id": 295,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "298": {
+      "sticker_id": 298,
+      "status": "need",
+      "quantity": 1
+    },
+    "299": {
+      "sticker_id": 299,
+      "status": "need",
+      "quantity": 1
+    },
+    "351": {
+      "sticker_id": 351,
+      "status": "have",
+      "quantity": 1
+    },
+    "352": {
+      "sticker_id": 352,
+      "status": "have",
+      "quantity": 1
+    },
+    "353": {
+      "sticker_id": 353,
+      "status": "duplicate",
+      "quantity": 1
+    },
+    "354": {
+      "sticker_id": 354,
+      "status": "need",
+      "quantity": 1
+    }
+  },
+  "profile": {
+    "id": "99999999-9999-9999-9999-999999999999",
+    "username": "eunielhenrique",
+    "display_name": "Niel Henrique",
+    "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=600&auto=format&fit=crop&q=80",
+    "city": "Rio de Janeiro",
+    "neighborhood": "Copacabana",
+    "lat": -23.492751590545193,
+    "lng": -46.84964525775398,
+    "geo_radius_km": 50,
+    "bio": "Minhas figurinhas da Copa do Mundo 2026."
+  }
+}
