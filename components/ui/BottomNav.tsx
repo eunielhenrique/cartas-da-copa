@@ -2,12 +2,12 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { BookIcon, CardsIcon, ZapIcon, MessageIcon, UserIcon } from '@/components/ui/Icons'
+import { BookIcon, CardsIcon, MapPinIcon, MessageIcon, UserIcon } from '@/components/ui/Icons'
 
 const NAV_ITEMS = [
   { href: '/album',    icon: BookIcon, label: 'Álbum',    special: false },
   { href: '/discover', icon: CardsIcon, label: 'Descobrir', special: true  },
-  { href: '/matches',  icon: ZapIcon, label: 'Matches',  special: false },
+  { href: '/nearby',   icon: MapPinIcon, label: 'Por Perto', special: false },
   { href: '/chat',     icon: MessageIcon, label: 'Chat',     special: false },
   { href: '/profile',  icon: UserIcon, label: 'Perfil',   special: false },
 ]
