@@ -40,9 +40,36 @@ const mockAuth = {
 }
 
 export function createClient() {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || ''
+  const isPlaceholder = supabaseUrl.includes('fetendaqmueqggiqozqh')
+
+  const customFetch = async (url: RequestInfo | URL, options?: RequestInit) => {
+    if (isPlaceholder) {
+      throw new Error('Supabase project URL is the default offline placeholder.')
+    }
+    const controller = new AbortController()
+    const id = setTimeout(() => controller.abort(), 2000)
+    try {
+      const response = await fetch(url, {
+        ...options,
+        signal: controller.signal
+      })
+      clearTimeout(id)
+      return response
+    } catch (error) {
+      clearTimeout(id)
+      throw error
+    }
+  }
+
   const client = createBrowserClient<Database>(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    {
+      global: {
+        fetch: customFetch
+      }
+    }
   )
 
   return new Proxy(client, {
